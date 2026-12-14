@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>내 일기장</title><link rel="stylesheet" href="/style.css"></head><body><div class="wrap"><h1><a href="/">📔 내 일기장</a></h1>
+<div class="card">
+  <h2><%= diary.title %></h2>
+  <div class="date"><%= new Date(diary.date).toLocaleDateString('ko-KR') %></div>
+  <pre><%= diary.content %></pre>
+</div>
+<div class="actions">
+  <a class="btn gray" href="/">목록</a>
+  <a class="btn" href="/diaries/<%= diary._id %>/edit">수정</a>
+  <form action="/diaries/<%= diary._id %>?_method=DELETE" method="POST" onsubmit="return confirm('정말 삭제할까요?')">
+    <button class="btn danger" type="submit">삭제</button>
+  </form>
+</div>
+</div></body></html>

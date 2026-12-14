@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>내 일기장</title><link rel="stylesheet" href="/style.css"></head><body><div class="wrap"><h1><a href="/">📔 내 일기장</a></h1>
+<form action="/diaries" method="POST">
+  <label>날짜</label><input type="date" name="date" value="<%= new Date().toISOString().slice(0,10) %>">
+  <label>제목</label><input type="text" name="title" required>
+  <label>내용</label><textarea name="content" required></textarea>
+  <button class="btn" type="submit">저장</button> <a class="btn gray" href="/">취소</a>
+</form>
+</div></body></html>
